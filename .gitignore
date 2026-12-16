@@ -1,0 +1,7 @@
+# Build and test output
+Build/
+Dist/
+Tests/*/Out/
+Tests/*/Obj/
+Tests/*/Build/
+Tests/*/build_log.txt
