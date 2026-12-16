@@ -8,7 +8,11 @@
   - Unity 2022.3.49f1 IL2CPP Windows x64: protected builds (experimental and normal mode) start
     and match the unprotected probe output.
   - The package imports and compiles in a fresh project.
-- Test setup (a test folder outside the repo, not committed):
+  - On GitHub as the private repo `thankyoucoinbase/MfuscatorRebuild`, branch `main`.
+  - No machine paths in the repo: `Scripts\vcvars.cmd` finds Visual Studio with vswhere and
+    prefers VS 2022 (VS 2026's compiler runs out of heap on the S_O payloads). The tests take the
+    Unity Editor root from `-UnityEditor` or `MF_UNITY_EDITOR`.
+- Test setup (a test folder outside the repo, not committed; the scripts are in `Tests\EndToEnd`):
   - `Editor\2022.3.49f1` is a copy of the installed Editor; only this copy is ever patched.
   - `Project` is the probe project. `Assets\Editor\BuildScript.cs` takes `-buildOut <exe>` and
     `-mfExperimental 0|1`.
