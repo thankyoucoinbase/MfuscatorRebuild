@@ -8,7 +8,9 @@
   - Unity 2022.3.49f1 IL2CPP Windows x64: protected builds (experimental and normal mode) start
     and match the unprotected probe output.
   - The package imports and compiles in a fresh project.
-  - On GitHub as the private repo `thankyoucoinbase/MfuscatorRebuild`, branch `main`.
+  - On GitHub as the **public** repo `thankyoucoinbase/MfuscatorRebuild`, branch `main` (the user chose
+    to publish everything, vendor files included). Release `v1.1.9-rebuild` has the .unitypackage
+    and Mfuscator.dll; to update it, rebuild both, then `gh release upload v1.1.9-rebuild <files> --clobber`.
   - No machine paths in the repo: `Scripts\vcvars.cmd` finds Visual Studio with vswhere and
     prefers VS 2022 (VS 2026's compiler runs out of heap on the S_O payloads). The tests take the
     Unity Editor root from `-UnityEditor` or `MF_UNITY_EDITOR`.
